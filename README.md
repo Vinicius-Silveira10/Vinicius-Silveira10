@@ -21,7 +21,6 @@
 
 ### 📂 Meus Projetos Principais
 
-- **[Logística Tycoon](https://github.com/Vinicius-Silveira10/simulador-de-transporte-logistico):** Simulador integrado com API .NET, React e Unity.
 - **[GreenMarket Protocol](https://github.com/Vinicius-Silveira10/Smart_Contract_Projeto_Fidelidade):** Infraestrutura Web3 com Staking e Tokens em Solidity.
 - **[Shop Recommender](https://github.com/Vinicius-Silveira10/smart-shop-recommender):** E-commerce com backend Java e motor de recomendação em Python.
 - **[ROV Autônomo](https://github.com/Vinicius-Silveira10/Rov-Autonomo):** Controle de veículos submarinos simulados via Python.
